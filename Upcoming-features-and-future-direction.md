@@ -7,13 +7,13 @@ One of the things I always wanted jeebox to do, was being used for translation. 
 
 Upcoming features:
 
-    * Indentation awareness! Like to-do-lists, or python (except cleaner and more powerful).
+* Indentation awareness! Like to-do-lists, or python (except cleaner and more powerful).
  
 
 Future direction:
 
-    * Some kinda translation app. A real-world useful app! Perhaps powered by machine-learning?
-        * I already made a translation demo years ago, but I want to focus on making it fully useful
-    * Give speedie a VM. And then release speedie! Once it is "fun to use".
-        * Without a VM its not fun, so thats the main deal.
+* Some kinda translation app. A real-world useful app! Perhaps powered by machine-learning?
+  * I already made a translation demo years ago, but I want to focus on making it fully useful
+* Give speedie a VM. And then release speedie! Once it is "fun to use".
+  * Without a VM its not fun, so thats the main deal.
 
