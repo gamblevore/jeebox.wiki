@@ -7,7 +7,7 @@ One of the things I always wanted jeebox to do, was being used for translation. 
 
 Upcoming features:
 
-* Indentation awareness! Like to-do-lists, or python (except cleaner and more powerful).
+* Indentation awareness! Like todo-lists, or python (except cleaner and more powerful).
  
 
 Future direction:
